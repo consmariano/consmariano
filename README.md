@@ -11,7 +11,7 @@
 ## 🔧 Technical Skills
 - **Programming:** Python, C++, MATLAB, SQL
 - **AI & Data:** Machine Learning (Scikit-learn, TensorFlow), Data Visualization, Decision-Support Systems
-- **Robotics & Control:** ROS, Automation Systems, Sensor Integration
+- **Robotics & Control:** Automation Systems, Sensor Integration
 - **Tools & Platforms:** Git, Docker, SolidWorks, LabVIEW
 
 ## 🚀 Featured Projects
